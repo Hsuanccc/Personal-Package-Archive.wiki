@@ -47,9 +47,9 @@ deb http://ppa.launchpad.net/dr-akulavich/lighttable/ubuntu/YOUR_UBUNTU_VERSION_
 3. 使用者需手動查找是否有更新的版本
 
 ## 3. Remove PPA & package
-#### remove the package installed by PPA
+#### 3.1. remove the package installed by PPA
 >`$sudo apt remove package_name`
-#### remove PPA
+#### 3.2. remove PPA
 >`$sudo add-apt-repository --remove ppa:PPA_name/ppa`
 
 or
