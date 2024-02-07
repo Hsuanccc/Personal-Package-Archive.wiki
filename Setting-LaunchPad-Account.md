@@ -29,7 +29,7 @@ If cannot use command to sync keyID, you can directly go to [Ubuntu Keyserver](h
 > [!TIP]
 > `$gpg --armor --export email@xxx.com` //you can get your PGP pubilc key
 
-Reference:[GnuPrivacyGuardHowto
+Reference：[GnuPrivacyGuardHowto
 ](https://help.ubuntu.com/community/GnuPrivacyGuardHowto)
 
 ## 1.3. Generate SSH key
