@@ -25,11 +25,11 @@ key ID :  EXX5X2XXX7FXXXXX
 
 :exclamation: **need to sync keyID with ubuntu keyserver first, then it can be uploaded to Launchpad and be verified.**
 
-If cannot use command to sync keyID, you can directly go to [ubuntu keyserver](https://keyserver.ubuntu.com/) and submit public key
+If cannot use command to sync keyID, you can directly go to [Ubuntu Keyserver](https://keyserver.ubuntu.com/) and submit public key
 > [!TIP]
 > `$gpg --armor --export email@xxx.com` //you can get your PGP pubilc key
 
-[Reference: GnuPrivacyGuardHowto
+Reference:[GnuPrivacyGuardHowto
 ](https://help.ubuntu.com/community/GnuPrivacyGuardHowto)
 
 ## 1.3. Generate SSH key
